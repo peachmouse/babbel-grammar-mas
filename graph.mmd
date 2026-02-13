@@ -1,0 +1,17 @@
+graph TD
+    START([__START__]) --> supervisor_router
+
+    supervisor_router -->|grammar question| pedagogical_worker
+    supervisor_router -->|simple query| final_synthesis
+
+    pedagogical_worker --> context_worker
+    context_worker --> final_synthesis
+
+    final_synthesis --> END_NODE([__END__])
+
+    style START fill:#e0f7e0,stroke:#333,color:#000
+    style END_NODE fill:#fce4ec,stroke:#333,color:#000
+    style supervisor_router fill:#bbdefb,stroke:#1565c0,color:#000
+    style pedagogical_worker fill:#fff9c4,stroke:#f9a825,color:#000
+    style context_worker fill:#fff9c4,stroke:#f9a825,color:#000
+    style final_synthesis fill:#bbdefb,stroke:#1565c0,color:#000

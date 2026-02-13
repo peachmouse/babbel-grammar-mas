@@ -1,0 +1,14 @@
+# Environment variables / secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Windows artifacts
+nul
+
+# IDE
+.vscode/
+.idea/
